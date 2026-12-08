@@ -1,0 +1,11 @@
+public guess0: int
+public guess1: int
+public guess2: int
+secret key0: int
+secret key1: int
+secret key2: int
+matches = False
+if key0 == guess0:
+    if key1 == guess1:
+        if key2 == guess2:
+            matches = True

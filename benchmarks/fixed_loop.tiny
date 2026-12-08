@@ -1,0 +1,6 @@
+secret key: int
+i = 0
+acc = key
+while i < 4:
+    acc = acc + key
+    i = i + 1

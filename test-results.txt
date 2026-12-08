@@ -1,0 +1,33 @@
+test_baseline_switch (test_optimization.OptimizationTests.test_baseline_switch) ... ok
+test_cache_is_per_invocation (test_optimization.OptimizationTests.test_cache_is_per_invocation) ... ok
+test_differential_assignments_and_mixed_predicates (test_optimization.OptimizationTests.test_differential_assignments_and_mixed_predicates) ... ok
+test_documented_example (test_optimization.OptimizationTests.test_documented_example) ... ok
+test_projection_cache_and_solver_unsat (test_optimization.OptimizationTests.test_projection_cache_and_solver_unsat) ... ok
+test_public_scaling_and_accounting (test_optimization.OptimizationTests.test_public_scaling_and_accounting) ... ok
+test_replay_mismatch_rejected (test_optimization.OptimizationTests.test_replay_mismatch_rejected) ... ok
+test_unknown_filter_falls_back_without_cache (test_optimization.OptimizationTests.test_unknown_filter_falls_back_without_cache) ... ok
+test_benchmarks (test_project.AnalysisTests.test_benchmarks) ... ok
+test_exhaustive_boolean_oracle (test_project.AnalysisTests.test_exhaustive_boolean_oracle) ... ok
+test_exhaustive_loop_oracle (test_project.AnalysisTests.test_exhaustive_loop_oracle) ... ok
+test_infeasible_branch (test_project.AnalysisTests.test_infeasible_branch) ... ok
+test_limits (test_project.AnalysisTests.test_limits) ... ok
+test_loop_exit_is_observed (test_project.AnalysisTests.test_loop_exit_is_observed) ... ok
+test_no_inputs_and_large_integer (test_project.AnalysisTests.test_no_inputs_and_large_integer) ... ok
+test_public_coupling (test_project.AnalysisTests.test_public_coupling) ... ok
+test_secret_overwrite (test_project.AnalysisTests.test_secret_overwrite) ... ok
+test_unknown_during_pair_query (test_project.AnalysisTests.test_unknown_during_pair_query) ... ok
+test_unknown_is_inconclusive (test_project.AnalysisTests.test_unknown_is_inconclusive) ... ok
+test_cli_replay (test_project.CLITests.test_cli_replay) ... ok
+test_exit_codes_and_json (test_project.CLITests.test_exit_codes_and_json) ... ok
+test_arithmetic_boolean (test_project.LanguageTests.test_arithmetic_boolean) ... ok
+test_exact_loop_boundary (test_project.LanguageTests.test_exact_loop_boundary) ... ok
+test_input_validation (test_project.LanguageTests.test_input_validation) ... ok
+test_join (test_project.LanguageTests.test_join) ... ok
+test_nested_loops_reset (test_project.LanguageTests.test_nested_loops_reset) ... ok
+test_rejections (test_project.LanguageTests.test_rejections) ... ok
+test_trace_locations (test_project.LanguageTests.test_trace_locations) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.585s
+
+OK

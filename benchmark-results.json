@@ -1,0 +1,1958 @@
+{
+  "python": "3.15.1",
+  "z3": "5.4.1",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "runs": [
+    {
+      "name": "early_exit",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "guess0": 0,
+          "guess1": 0,
+          "guess2": 0,
+          "key0": 0,
+          "key1": 0,
+          "key2": 0
+        },
+        "inputs_b": {
+          "guess0": 0,
+          "guess1": 0,
+          "guess2": 0,
+          "key0": 0,
+          "key1": 0,
+          "key2": 1
+        },
+        "trace_a": [
+          [
+            8,
+            0,
+            true
+          ],
+          [
+            9,
+            4,
+            true
+          ],
+          [
+            10,
+            8,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            8,
+            0,
+            true
+          ],
+          [
+            9,
+            4,
+            true
+          ],
+          [
+            10,
+            8,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 2,
+          "a": [
+            10,
+            8,
+            true
+          ],
+          "b": [
+            10,
+            8,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 15,
+        "paths": 4,
+        "pairs": 1,
+        "solver_calls": 7,
+        "seconds": 0.020199000000502565
+      },
+      "limits": {
+        "loop_bound": 0,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "early_exit",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "guess0": 0,
+          "guess1": 0,
+          "guess2": 0,
+          "key0": 0,
+          "key1": 0,
+          "key2": 0
+        },
+        "inputs_b": {
+          "guess0": 0,
+          "guess1": 0,
+          "guess2": 0,
+          "key0": 0,
+          "key1": 0,
+          "key2": 1
+        },
+        "trace_a": [
+          [
+            8,
+            0,
+            true
+          ],
+          [
+            9,
+            4,
+            true
+          ],
+          [
+            10,
+            8,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            8,
+            0,
+            true
+          ],
+          [
+            9,
+            4,
+            true
+          ],
+          [
+            10,
+            8,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 2,
+          "a": [
+            10,
+            8,
+            true
+          ],
+          "b": [
+            10,
+            8,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 15,
+        "paths": 4,
+        "pairs": 1,
+        "solver_calls": 7,
+        "seconds": 0.012138291998780915
+      },
+      "limits": {
+        "loop_bound": 2,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "early_exit",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "guess0": 0,
+          "guess1": 0,
+          "guess2": 0,
+          "key0": 0,
+          "key1": 0,
+          "key2": 0
+        },
+        "inputs_b": {
+          "guess0": 0,
+          "guess1": 0,
+          "guess2": 0,
+          "key0": 0,
+          "key1": 0,
+          "key2": 1
+        },
+        "trace_a": [
+          [
+            8,
+            0,
+            true
+          ],
+          [
+            9,
+            4,
+            true
+          ],
+          [
+            10,
+            8,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            8,
+            0,
+            true
+          ],
+          [
+            9,
+            4,
+            true
+          ],
+          [
+            10,
+            8,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 2,
+          "a": [
+            10,
+            8,
+            true
+          ],
+          "b": [
+            10,
+            8,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 15,
+        "paths": 4,
+        "pairs": 1,
+        "solver_calls": 7,
+        "seconds": 0.012617249998584157
+      },
+      "limits": {
+        "loop_bound": 4,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "early_exit",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "guess0": 0,
+          "guess1": 0,
+          "guess2": 0,
+          "key0": 0,
+          "key1": 0,
+          "key2": 0
+        },
+        "inputs_b": {
+          "guess0": 0,
+          "guess1": 0,
+          "guess2": 0,
+          "key0": 0,
+          "key1": 0,
+          "key2": 1
+        },
+        "trace_a": [
+          [
+            8,
+            0,
+            true
+          ],
+          [
+            9,
+            4,
+            true
+          ],
+          [
+            10,
+            8,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            8,
+            0,
+            true
+          ],
+          [
+            9,
+            4,
+            true
+          ],
+          [
+            10,
+            8,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 2,
+          "a": [
+            10,
+            8,
+            true
+          ],
+          "b": [
+            10,
+            8,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 15,
+        "paths": 4,
+        "pairs": 1,
+        "solver_calls": 7,
+        "seconds": 0.011907792000783957
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "early_exit_repaired",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 8,
+        "paths": 1,
+        "pairs": 0,
+        "solver_calls": 0,
+        "seconds": 0.00020162500004516914
+      },
+      "limits": {
+        "loop_bound": 0,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "early_exit_repaired",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 8,
+        "paths": 1,
+        "pairs": 0,
+        "solver_calls": 0,
+        "seconds": 0.0001618329988559708
+      },
+      "limits": {
+        "loop_bound": 2,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "early_exit_repaired",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 8,
+        "paths": 1,
+        "pairs": 0,
+        "solver_calls": 0,
+        "seconds": 0.0001585830013937084
+      },
+      "limits": {
+        "loop_bound": 4,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "early_exit_repaired",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 8,
+        "paths": 1,
+        "pairs": 0,
+        "solver_calls": 0,
+        "seconds": 0.00015758299923618324
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "fixed_loop",
+      "size": null,
+      "status": "inconclusive",
+      "witness": null,
+      "reasons": [
+        "loop_bound"
+      ],
+      "stats": {
+        "states": 4,
+        "paths": 0,
+        "pairs": 0,
+        "solver_calls": 2,
+        "seconds": 0.0009467919990129303
+      },
+      "limits": {
+        "loop_bound": 0,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "fixed_loop",
+      "size": null,
+      "status": "inconclusive",
+      "witness": null,
+      "reasons": [
+        "loop_bound"
+      ],
+      "stats": {
+        "states": 10,
+        "paths": 0,
+        "pairs": 0,
+        "solver_calls": 6,
+        "seconds": 0.002677291999134468
+      },
+      "limits": {
+        "loop_bound": 2,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "fixed_loop",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 17,
+        "paths": 1,
+        "pairs": 0,
+        "solver_calls": 10,
+        "seconds": 0.004377708000902203
+      },
+      "limits": {
+        "loop_bound": 4,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "fixed_loop",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 17,
+        "paths": 1,
+        "pairs": 0,
+        "solver_calls": 10,
+        "seconds": 0.00445933400078502
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "public_branch",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 7,
+        "paths": 2,
+        "pairs": 1,
+        "solver_calls": 3,
+        "seconds": 0.004531208000116749
+      },
+      "limits": {
+        "loop_bound": 0,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "public_branch",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 7,
+        "paths": 2,
+        "pairs": 1,
+        "solver_calls": 3,
+        "seconds": 0.004628709000826348
+      },
+      "limits": {
+        "loop_bound": 2,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "public_branch",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 7,
+        "paths": 2,
+        "pairs": 1,
+        "solver_calls": 3,
+        "seconds": 0.004528250001385459
+      },
+      "limits": {
+        "loop_bound": 4,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "public_branch",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 7,
+        "paths": 2,
+        "pairs": 1,
+        "solver_calls": 3,
+        "seconds": 0.004459125000721542
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "repaired",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 4,
+        "paths": 1,
+        "pairs": 0,
+        "solver_calls": 0,
+        "seconds": 5.762499858974479e-05
+      },
+      "limits": {
+        "loop_bound": 0,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "repaired",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 4,
+        "paths": 1,
+        "pairs": 0,
+        "solver_calls": 0,
+        "seconds": 4.783300028066151e-05
+      },
+      "limits": {
+        "loop_bound": 2,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "repaired",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 4,
+        "paths": 1,
+        "pairs": 0,
+        "solver_calls": 0,
+        "seconds": 4.562499998428393e-05
+      },
+      "limits": {
+        "loop_bound": 4,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "repaired",
+      "size": null,
+      "status": "no_leak_within_bound",
+      "witness": null,
+      "reasons": [],
+      "stats": {
+        "states": 4,
+        "paths": 1,
+        "pairs": 0,
+        "solver_calls": 0,
+        "seconds": 4.5124999815016054e-05
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "secret_branch",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "threshold": 0,
+          "key": 1
+        },
+        "inputs_b": {
+          "threshold": 0,
+          "key": 0
+        },
+        "trace_a": [
+          [
+            3,
+            0,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 0,
+          "a": [
+            3,
+            0,
+            true
+          ],
+          "b": [
+            3,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 7,
+        "paths": 2,
+        "pairs": 1,
+        "solver_calls": 3,
+        "seconds": 0.004940917000567424
+      },
+      "limits": {
+        "loop_bound": 0,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "secret_branch",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "threshold": 0,
+          "key": 1
+        },
+        "inputs_b": {
+          "threshold": 0,
+          "key": 0
+        },
+        "trace_a": [
+          [
+            3,
+            0,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 0,
+          "a": [
+            3,
+            0,
+            true
+          ],
+          "b": [
+            3,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 7,
+        "paths": 2,
+        "pairs": 1,
+        "solver_calls": 3,
+        "seconds": 0.004671833999964292
+      },
+      "limits": {
+        "loop_bound": 2,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "secret_branch",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "threshold": 0,
+          "key": 1
+        },
+        "inputs_b": {
+          "threshold": 0,
+          "key": 0
+        },
+        "trace_a": [
+          [
+            3,
+            0,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 0,
+          "a": [
+            3,
+            0,
+            true
+          ],
+          "b": [
+            3,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 7,
+        "paths": 2,
+        "pairs": 1,
+        "solver_calls": 3,
+        "seconds": 0.004606000000421773
+      },
+      "limits": {
+        "loop_bound": 4,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "secret_branch",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "threshold": 0,
+          "key": 1
+        },
+        "inputs_b": {
+          "threshold": 0,
+          "key": 0
+        },
+        "trace_a": [
+          [
+            3,
+            0,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 0,
+          "a": [
+            3,
+            0,
+            true
+          ],
+          "b": [
+            3,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 7,
+        "paths": 2,
+        "pairs": 1,
+        "solver_calls": 3,
+        "seconds": 0.004574082999170059
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "secret_loop",
+      "size": null,
+      "status": "inconclusive",
+      "witness": null,
+      "reasons": [
+        "loop_bound"
+      ],
+      "stats": {
+        "states": 4,
+        "paths": 1,
+        "pairs": 0,
+        "solver_calls": 2,
+        "seconds": 0.0030379170002561295
+      },
+      "limits": {
+        "loop_bound": 0,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "secret_loop",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "count": 2
+        },
+        "inputs_b": {
+          "count": 1
+        },
+        "trace_a": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "trace_b": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 1,
+          "a": [
+            3,
+            0,
+            true
+          ],
+          "b": [
+            3,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [
+        "loop_bound"
+      ],
+      "stats": {
+        "states": 10,
+        "paths": 3,
+        "pairs": 1,
+        "solver_calls": 7,
+        "seconds": 0.011615792000156944
+      },
+      "limits": {
+        "loop_bound": 2,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "secret_loop",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "count": 4
+        },
+        "inputs_b": {
+          "count": 3
+        },
+        "trace_a": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "trace_b": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 3,
+          "a": [
+            3,
+            0,
+            true
+          ],
+          "b": [
+            3,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 16,
+        "paths": 5,
+        "pairs": 1,
+        "solver_calls": 11,
+        "seconds": 0.01897583300160477
+      },
+      "limits": {
+        "loop_bound": 4,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "secret_loop",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "count": 4
+        },
+        "inputs_b": {
+          "count": 3
+        },
+        "trace_a": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "trace_b": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 3,
+          "a": [
+            3,
+            0,
+            true
+          ],
+          "b": [
+            3,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 16,
+        "paths": 5,
+        "pairs": 1,
+        "solver_calls": 11,
+        "seconds": 0.018767916999422596
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "unbounded_loop",
+      "size": null,
+      "status": "inconclusive",
+      "witness": null,
+      "reasons": [
+        "loop_bound"
+      ],
+      "stats": {
+        "states": 4,
+        "paths": 1,
+        "pairs": 0,
+        "solver_calls": 2,
+        "seconds": 0.0032365829993068473
+      },
+      "limits": {
+        "loop_bound": 0,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "unbounded_loop",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "count": 2
+        },
+        "inputs_b": {
+          "count": 1
+        },
+        "trace_a": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "trace_b": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 1,
+          "a": [
+            3,
+            0,
+            true
+          ],
+          "b": [
+            3,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [
+        "loop_bound"
+      ],
+      "stats": {
+        "states": 10,
+        "paths": 3,
+        "pairs": 1,
+        "solver_calls": 7,
+        "seconds": 0.011583166999116656
+      },
+      "limits": {
+        "loop_bound": 2,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "unbounded_loop",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "count": 4
+        },
+        "inputs_b": {
+          "count": 3
+        },
+        "trace_a": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "trace_b": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 3,
+          "a": [
+            3,
+            0,
+            true
+          ],
+          "b": [
+            3,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [
+        "loop_bound"
+      ],
+      "stats": {
+        "states": 16,
+        "paths": 5,
+        "pairs": 1,
+        "solver_calls": 11,
+        "seconds": 0.017862165999758872
+      },
+      "limits": {
+        "loop_bound": 4,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "unbounded_loop",
+      "size": null,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "count": 8
+        },
+        "inputs_b": {
+          "count": 7
+        },
+        "trace_a": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "trace_b": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 7,
+          "a": [
+            3,
+            0,
+            true
+          ],
+          "b": [
+            3,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [
+        "loop_bound"
+      ],
+      "stats": {
+        "states": 28,
+        "paths": 9,
+        "pairs": 1,
+        "solver_calls": 19,
+        "seconds": 0.031904499999654945
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "independent_branches",
+      "size": 1,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "s0": true
+        },
+        "inputs_b": {
+          "s0": false
+        },
+        "trace_a": [
+          [
+            2,
+            0,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            2,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 0,
+          "a": [
+            2,
+            0,
+            true
+          ],
+          "b": [
+            2,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 6,
+        "paths": 2,
+        "pairs": 1,
+        "solver_calls": 3,
+        "seconds": 0.0019640829996205866
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "independent_branches",
+      "size": 2,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "s0": true,
+          "s1": true
+        },
+        "inputs_b": {
+          "s0": true,
+          "s1": false
+        },
+        "trace_a": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            7,
+            0,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            7,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 1,
+          "a": [
+            7,
+            0,
+            true
+          ],
+          "b": [
+            7,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 15,
+        "paths": 4,
+        "pairs": 1,
+        "solver_calls": 7,
+        "seconds": 0.004333625000072061
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "independent_branches",
+      "size": 4,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "s0": true,
+          "s1": true,
+          "s2": true,
+          "s3": true
+        },
+        "inputs_b": {
+          "s0": true,
+          "s1": true,
+          "s2": true,
+          "s3": false
+        },
+        "trace_a": [
+          [
+            5,
+            0,
+            true
+          ],
+          [
+            9,
+            0,
+            true
+          ],
+          [
+            13,
+            0,
+            true
+          ],
+          [
+            17,
+            0,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            5,
+            0,
+            true
+          ],
+          [
+            9,
+            0,
+            true
+          ],
+          [
+            13,
+            0,
+            true
+          ],
+          [
+            17,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 3,
+          "a": [
+            17,
+            0,
+            true
+          ],
+          "b": [
+            17,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 65,
+        "paths": 16,
+        "pairs": 1,
+        "solver_calls": 31,
+        "seconds": 0.018671124998945743
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "independent_branches",
+      "size": 6,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "s0": true,
+          "s1": true,
+          "s2": true,
+          "s3": true,
+          "s4": true,
+          "s5": true
+        },
+        "inputs_b": {
+          "s0": true,
+          "s1": true,
+          "s2": true,
+          "s3": true,
+          "s4": true,
+          "s5": false
+        },
+        "trace_a": [
+          [
+            7,
+            0,
+            true
+          ],
+          [
+            11,
+            0,
+            true
+          ],
+          [
+            15,
+            0,
+            true
+          ],
+          [
+            19,
+            0,
+            true
+          ],
+          [
+            23,
+            0,
+            true
+          ],
+          [
+            27,
+            0,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            7,
+            0,
+            true
+          ],
+          [
+            11,
+            0,
+            true
+          ],
+          [
+            15,
+            0,
+            true
+          ],
+          [
+            19,
+            0,
+            true
+          ],
+          [
+            23,
+            0,
+            true
+          ],
+          [
+            27,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 5,
+          "a": [
+            27,
+            0,
+            true
+          ],
+          "b": [
+            27,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 259,
+        "paths": 64,
+        "pairs": 1,
+        "solver_calls": 127,
+        "seconds": 0.07549833299890452
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    },
+    {
+      "name": "independent_branches",
+      "size": 8,
+      "status": "leak",
+      "witness": {
+        "inputs_a": {
+          "s0": true,
+          "s1": true,
+          "s2": true,
+          "s3": true,
+          "s4": true,
+          "s5": true,
+          "s6": true,
+          "s7": true
+        },
+        "inputs_b": {
+          "s0": true,
+          "s1": true,
+          "s2": true,
+          "s3": true,
+          "s4": true,
+          "s5": true,
+          "s6": true,
+          "s7": false
+        },
+        "trace_a": [
+          [
+            9,
+            0,
+            true
+          ],
+          [
+            13,
+            0,
+            true
+          ],
+          [
+            17,
+            0,
+            true
+          ],
+          [
+            21,
+            0,
+            true
+          ],
+          [
+            25,
+            0,
+            true
+          ],
+          [
+            29,
+            0,
+            true
+          ],
+          [
+            33,
+            0,
+            true
+          ],
+          [
+            37,
+            0,
+            true
+          ]
+        ],
+        "trace_b": [
+          [
+            9,
+            0,
+            true
+          ],
+          [
+            13,
+            0,
+            true
+          ],
+          [
+            17,
+            0,
+            true
+          ],
+          [
+            21,
+            0,
+            true
+          ],
+          [
+            25,
+            0,
+            true
+          ],
+          [
+            29,
+            0,
+            true
+          ],
+          [
+            33,
+            0,
+            true
+          ],
+          [
+            37,
+            0,
+            false
+          ]
+        ],
+        "first_divergence": {
+          "index": 7,
+          "a": [
+            37,
+            0,
+            true
+          ],
+          "b": [
+            37,
+            0,
+            false
+          ]
+        },
+        "replay_validated": true
+      },
+      "reasons": [],
+      "stats": {
+        "states": 1029,
+        "paths": 256,
+        "pairs": 1,
+        "solver_calls": 511,
+        "seconds": 0.3081095830002596
+      },
+      "limits": {
+        "loop_bound": 8,
+        "max_states": 10000,
+        "max_pairs": 100000,
+        "solver_timeout_ms": 1000
+      }
+    }
+  ]
+}

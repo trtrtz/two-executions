@@ -1,0 +1,8 @@
+public guess0: int
+public guess1: int
+public guess2: int
+secret key0: int
+secret key1: int
+secret key2: int
+# Pure Boolean expressions have no branch events in this language.
+matches = (key0 == guess0) and (key1 == guess1) and (key2 == guess2)

@@ -1,0 +1,6 @@
+public threshold: int
+secret key: int
+if threshold > 0:
+    result = key + 1
+else:
+    result = key - 1

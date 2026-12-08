@@ -1,0 +1,1741 @@
+{
+  "metadata": {
+    "date_utc": "2026-12-08T20:42:55.351429+00:00",
+    "python": "3.15.1",
+    "z3": "5.3.2",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "repetitions": 3,
+    "method": "Sequential in one process, alternating mode order by repetition; no warmup exclusion; analyzer wall time includes replay, excludes parsing; no confidence intervals.",
+    "sha256": {
+      "twoexec/analysis.py": "bbe28cee949a22a2768944654d9518a6071c15438290a3259afef03669c9aff5",
+      "twoexec/baseline.py": "b859d3bdd86a36411622bce67c6571817eedb32048c7bb993c6cd28b3cbe2ee0",
+      "twoexec/concrete.py": "95d1102ffc03c8daf02be00d48137c2c9138ccf2e6cee20bd338698661ea2bf3",
+      "twoexec/__init__.py": "d84524835bcbaa46e4d4d50d0596de235760af520fb72d3a5bf7856f779afa24",
+      "twoexec/cli.py": "5f88feea27ded7995851c908c65309cf69284058098b188d0434404105b1eb8c",
+      "twoexec/language.py": "d6bf20b1de1712b6f2ae243cdfa8c1b5056d1b7a1eca10000ee0a1698cc46e36",
+      "twoexec/__main__.py": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4"
+    }
+  },
+  "results": [
+    {
+      "case": "early_exit/bound=0",
+      "source": "public guess0: int\npublic guess1: int\npublic guess2: int\nsecret key0: int\nsecret key1: int\nsecret key2: int\nmatches = False\nif key0 == guess0:\n    if key1 == guess1:\n        if key2 == guess2:\n            matches = True\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.012495833012508228,
+        "min_seconds": 0.012313167011598125,
+        "max_seconds": 0.01814875000854954,
+        "stats": {
+          "states": 15,
+          "paths": 4,
+          "pairs": 1,
+          "solver_calls": 7,
+          "seconds": 0.01814875000854954
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.015158082998823375,
+        "min_seconds": 0.015007959009381011,
+        "max_seconds": 0.015329290996305645,
+        "stats": {
+          "states": 15,
+          "paths": 4,
+          "pairs": 1,
+          "solver_calls": 7,
+          "path_solver_calls": 6,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.010465667000971735,
+          "pair_seconds": 0.004691457987064496,
+          "seconds": 0.015158082998823375
+        }
+      },
+      "speedup": 0.824367633656459
+    },
+    {
+      "case": "early_exit/bound=2",
+      "source": "public guess0: int\npublic guess1: int\npublic guess2: int\nsecret key0: int\nsecret key1: int\nsecret key2: int\nmatches = False\nif key0 == guess0:\n    if key1 == guess1:\n        if key2 == guess2:\n            matches = True\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.011850542010506615,
+        "min_seconds": 0.011751874990295619,
+        "max_seconds": 0.012250625004526228,
+        "stats": {
+          "states": 15,
+          "paths": 4,
+          "pairs": 1,
+          "solver_calls": 7,
+          "seconds": 0.012250625004526228
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.014743042003829032,
+        "min_seconds": 0.014500249992124736,
+        "max_seconds": 0.014767833024961874,
+        "stats": {
+          "states": 15,
+          "paths": 4,
+          "pairs": 1,
+          "solver_calls": 7,
+          "path_solver_calls": 6,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.009791332995519042,
+          "pair_seconds": 0.004708167019998655,
+          "seconds": 0.014500249992124736
+        }
+      },
+      "speedup": 0.8038057551100253
+    },
+    {
+      "case": "early_exit/bound=4",
+      "source": "public guess0: int\npublic guess1: int\npublic guess2: int\nsecret key0: int\nsecret key1: int\nsecret key2: int\nmatches = False\nif key0 == guess0:\n    if key1 == guess1:\n        if key2 == guess2:\n            matches = True\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.01158283298718743,
+        "min_seconds": 0.011555416014743969,
+        "max_seconds": 0.011724417010555044,
+        "stats": {
+          "states": 15,
+          "paths": 4,
+          "pairs": 1,
+          "solver_calls": 7,
+          "seconds": 0.011724417010555044
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.014247084007365629,
+        "min_seconds": 0.014227834006305784,
+        "max_seconds": 0.014775624993490055,
+        "stats": {
+          "states": 15,
+          "paths": 4,
+          "pairs": 1,
+          "solver_calls": 7,
+          "path_solver_calls": 6,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.009718459012219682,
+          "pair_seconds": 0.004508957994403318,
+          "seconds": 0.014227834006305784
+        }
+      },
+      "speedup": 0.8129967494540776
+    },
+    {
+      "case": "early_exit/bound=8",
+      "source": "public guess0: int\npublic guess1: int\npublic guess2: int\nsecret key0: int\nsecret key1: int\nsecret key2: int\nmatches = False\nif key0 == guess0:\n    if key1 == guess1:\n        if key2 == guess2:\n            matches = True\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.011670000007143244,
+        "min_seconds": 0.01160475000506267,
+        "max_seconds": 0.012797584000509232,
+        "stats": {
+          "states": 15,
+          "paths": 4,
+          "pairs": 1,
+          "solver_calls": 7,
+          "seconds": 0.012797584000509232
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.014649250020738691,
+        "min_seconds": 0.014159042009850964,
+        "max_seconds": 0.01481208298355341,
+        "stats": {
+          "states": 15,
+          "paths": 4,
+          "pairs": 1,
+          "solver_calls": 7,
+          "path_solver_calls": 6,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.010031333018559963,
+          "pair_seconds": 0.004617416008841246,
+          "seconds": 0.014649250020738691
+        }
+      },
+      "speedup": 0.7966278130704456
+    },
+    {
+      "case": "early_exit_repaired/bound=0",
+      "source": "public guess0: int\npublic guess1: int\npublic guess2: int\nsecret key0: int\nsecret key1: int\nsecret key2: int\n# Pure Boolean expressions have no branch events in this language.\nmatches = (key0 == guess0) and (key1 == guess1) and (key2 == guess2)\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.00015516698476858437,
+        "min_seconds": 0.00015354101196862757,
+        "max_seconds": 0.00022841600002720952,
+        "stats": {
+          "states": 8,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "seconds": 0.00022841600002720952
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.00020070900791324675,
+        "min_seconds": 0.00019129100837744772,
+        "max_seconds": 0.0002215420245192945,
+        "stats": {
+          "states": 8,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "path_solver_calls": 0,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.00016641701222397387,
+          "pair_seconds": 5.487501039169729e-05,
+          "seconds": 0.0002215420245192945
+        }
+      },
+      "speedup": 0.7730942740529753
+    },
+    {
+      "case": "early_exit_repaired/bound=2",
+      "source": "public guess0: int\npublic guess1: int\npublic guess2: int\nsecret key0: int\nsecret key1: int\nsecret key2: int\n# Pure Boolean expressions have no branch events in this language.\nmatches = (key0 == guess0) and (key1 == guess1) and (key2 == guess2)\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.00015404200530610979,
+        "min_seconds": 0.0001500000071246177,
+        "max_seconds": 0.0001633340143598616,
+        "stats": {
+          "states": 8,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "seconds": 0.0001633340143598616
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.00019312501535750926,
+        "min_seconds": 0.0001889580162242055,
+        "max_seconds": 0.00019545800751075149,
+        "stats": {
+          "states": 8,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "path_solver_calls": 0,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.00015304199769161642,
+          "pair_seconds": 4.216600791551173e-05,
+          "seconds": 0.00019545800751075149
+        }
+      },
+      "speedup": 0.7976284430111253
+    },
+    {
+      "case": "early_exit_repaired/bound=4",
+      "source": "public guess0: int\npublic guess1: int\npublic guess2: int\nsecret key0: int\nsecret key1: int\nsecret key2: int\n# Pure Boolean expressions have no branch events in this language.\nmatches = (key0 == guess0) and (key1 == guess1) and (key2 == guess2)\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.00015100001473911107,
+        "min_seconds": 0.0001500419748481363,
+        "max_seconds": 0.00016554200556129217,
+        "stats": {
+          "states": 8,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "seconds": 0.00016554200556129217
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.00019187497673556209,
+        "min_seconds": 0.00018870801432058215,
+        "max_seconds": 0.0001975830236915499,
+        "stats": {
+          "states": 8,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "path_solver_calls": 0,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.00015600002370774746,
+          "pair_seconds": 4.133401671424508e-05,
+          "seconds": 0.0001975830236915499
+        }
+      },
+      "speedup": 0.7869708562738538
+    },
+    {
+      "case": "early_exit_repaired/bound=8",
+      "source": "public guess0: int\npublic guess1: int\npublic guess2: int\nsecret key0: int\nsecret key1: int\nsecret key2: int\n# Pure Boolean expressions have no branch events in this language.\nmatches = (key0 == guess0) and (key1 == guess1) and (key2 == guess2)\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.00015387500752694905,
+        "min_seconds": 0.00014908300363458693,
+        "max_seconds": 0.00016175000928342342,
+        "stats": {
+          "states": 8,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "seconds": 0.00016175000928342342
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.00019041699124500155,
+        "min_seconds": 0.00019029199029318988,
+        "max_seconds": 0.00019424999481998384,
+        "stats": {
+          "states": 8,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "path_solver_calls": 0,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.0001526669948361814,
+          "pair_seconds": 4.1292019886896014e-05,
+          "seconds": 0.00019424999481998384
+        }
+      },
+      "speedup": 0.808094942162827
+    },
+    {
+      "case": "fixed_loop/bound=0",
+      "source": "secret key: int\ni = 0\nacc = key\nwhile i < 4:\n    acc = acc + key\n    i = i + 1\n",
+      "status": "inconclusive",
+      "baseline": {
+        "median_seconds": 0.0009680420043878257,
+        "min_seconds": 0.0009485830087214708,
+        "max_seconds": 0.0010566660203039646,
+        "stats": {
+          "states": 4,
+          "paths": 0,
+          "pairs": 0,
+          "solver_calls": 2,
+          "seconds": 0.0010566660203039646
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.0009398749971296638,
+        "min_seconds": 0.0009140410111285746,
+        "max_seconds": 0.0009699999936856329,
+        "stats": {
+          "states": 4,
+          "paths": 0,
+          "pairs": 0,
+          "solver_calls": 2,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.0009120409958995879,
+          "pair_seconds": 1.6250123735517263e-06,
+          "seconds": 0.0009140410111285746
+        }
+      },
+      "speedup": 1.0299688866542707
+    },
+    {
+      "case": "fixed_loop/bound=2",
+      "source": "secret key: int\ni = 0\nacc = key\nwhile i < 4:\n    acc = acc + key\n    i = i + 1\n",
+      "status": "inconclusive",
+      "baseline": {
+        "median_seconds": 0.0029681250161956996,
+        "min_seconds": 0.0027752919995691627,
+        "max_seconds": 0.0030156249995343387,
+        "stats": {
+          "states": 10,
+          "paths": 0,
+          "pairs": 0,
+          "solver_calls": 6,
+          "seconds": 0.0030156249995343387
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.0030631250119768083,
+        "min_seconds": 0.0029042500245850533,
+        "max_seconds": 0.003600416996050626,
+        "stats": {
+          "states": 10,
+          "paths": 0,
+          "pairs": 0,
+          "solver_calls": 6,
+          "path_solver_calls": 6,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.0035957499931100756,
+          "pair_seconds": 3.541994374245405e-06,
+          "seconds": 0.003600416996050626
+        }
+      },
+      "speedup": 0.9689859227391442
+    },
+    {
+      "case": "fixed_loop/bound=4",
+      "source": "secret key: int\ni = 0\nacc = key\nwhile i < 4:\n    acc = acc + key\n    i = i + 1\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.004784624994499609,
+        "min_seconds": 0.004736374976346269,
+        "max_seconds": 0.004790374980075285,
+        "stats": {
+          "states": 17,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 10,
+          "seconds": 0.004790374980075285
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.00594833301147446,
+        "min_seconds": 0.005657458008499816,
+        "max_seconds": 0.006002166017424315,
+        "stats": {
+          "states": 17,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 10,
+          "path_solver_calls": 10,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.004721750010503456,
+          "pair_seconds": 0.0009352499910164624,
+          "seconds": 0.005657458008499816
+        }
+      },
+      "speedup": 0.8043640100966045
+    },
+    {
+      "case": "fixed_loop/bound=8",
+      "source": "secret key: int\ni = 0\nacc = key\nwhile i < 4:\n    acc = acc + key\n    i = i + 1\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.004797000001417473,
+        "min_seconds": 0.004738499992527068,
+        "max_seconds": 0.004802042007213458,
+        "stats": {
+          "states": 17,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 10,
+          "seconds": 0.004738499992527068
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.005625000019790605,
+        "min_seconds": 0.005576083000050858,
+        "max_seconds": 0.00566291599534452,
+        "stats": {
+          "states": 17,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 10,
+          "path_solver_calls": 10,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.004661624989239499,
+          "pair_seconds": 0.0009138750028796494,
+          "seconds": 0.005576083000050858
+        }
+      },
+      "speedup": 0.8527999972515636
+    },
+    {
+      "case": "public_branch/bound=0",
+      "source": "public threshold: int\nsecret key: int\nif threshold > 0:\n    result = key + 1\nelse:\n    result = key - 1\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.005293541995342821,
+        "min_seconds": 0.004881542001385242,
+        "max_seconds": 0.005296834016917273,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "seconds": 0.005293541995342821
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.004101124999579042,
+        "min_seconds": 0.003996541985543445,
+        "max_seconds": 0.004275166022125632,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 2,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 1,
+          "public_unknown": 0,
+          "pairs_pruned": 1,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.003385749994777143,
+          "pair_seconds": 0.0007150410092435777,
+          "seconds": 0.004101124999579042
+        }
+      },
+      "speedup": 1.2907536336703158
+    },
+    {
+      "case": "public_branch/bound=2",
+      "source": "public threshold: int\nsecret key: int\nif threshold > 0:\n    result = key + 1\nelse:\n    result = key - 1\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.0049399590061511844,
+        "min_seconds": 0.004886958020506427,
+        "max_seconds": 0.004954333009663969,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "seconds": 0.004886958020506427
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.0039041669806465507,
+        "min_seconds": 0.0038953329785726964,
+        "max_seconds": 0.003931499988539144,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 2,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 1,
+          "public_unknown": 0,
+          "pairs_pruned": 1,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.0033035420055966824,
+          "pair_seconds": 0.0006002919981256127,
+          "seconds": 0.0039041669806465507
+        }
+      },
+      "speedup": 1.2653042327951611
+    },
+    {
+      "case": "public_branch/bound=4",
+      "source": "public threshold: int\nsecret key: int\nif threshold > 0:\n    result = key + 1\nelse:\n    result = key - 1\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.004845999996177852,
+        "min_seconds": 0.004801375005627051,
+        "max_seconds": 0.0049125000077765435,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "seconds": 0.0049125000077765435
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.003954499989049509,
+        "min_seconds": 0.0039149159856606275,
+        "max_seconds": 0.00400491600157693,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 2,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 1,
+          "public_unknown": 0,
+          "pairs_pruned": 1,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.0033525000035297126,
+          "pair_seconds": 0.0006518749869428575,
+          "seconds": 0.00400491600157693
+        }
+      },
+      "speedup": 1.225439375293214
+    },
+    {
+      "case": "public_branch/bound=8",
+      "source": "public threshold: int\nsecret key: int\nif threshold > 0:\n    result = key + 1\nelse:\n    result = key - 1\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.004937916994094849,
+        "min_seconds": 0.004842458001803607,
+        "max_seconds": 0.004941166989738122,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "seconds": 0.004842458001803607
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.004235583997797221,
+        "min_seconds": 0.004217374982545152,
+        "max_seconds": 0.00459450000198558,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 2,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 1,
+          "public_unknown": 0,
+          "pairs_pruned": 1,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.0035542499972507358,
+          "pair_seconds": 0.0006806250021327287,
+          "seconds": 0.004235583997797221
+        }
+      },
+      "speedup": 1.1658172749408078
+    },
+    {
+      "case": "repaired/bound=0",
+      "source": "public guess: int\nsecret key: int\nmatches = key == guess\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 4.3666979763656855e-05,
+        "min_seconds": 4.137499490752816e-05,
+        "max_seconds": 9.604101069271564e-05,
+        "stats": {
+          "states": 4,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "seconds": 9.604101069271564e-05
+        }
+      },
+      "optimized": {
+        "median_seconds": 9.291700553148985e-05,
+        "min_seconds": 8.179200813174248e-05,
+        "max_seconds": 0.000132125016534701,
+        "stats": {
+          "states": 4,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "path_solver_calls": 0,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 5.237499135546386e-05,
+          "pair_seconds": 7.933302549645305e-05,
+          "seconds": 0.000132125016534701
+        }
+      },
+      "speedup": 0.4699568126833143
+    },
+    {
+      "case": "repaired/bound=2",
+      "source": "public guess: int\nsecret key: int\nmatches = key == guess\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 4.31249791290611e-05,
+        "min_seconds": 4.1791005060076714e-05,
+        "max_seconds": 4.854099825024605e-05,
+        "stats": {
+          "states": 4,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "seconds": 4.854099825024605e-05
+        }
+      },
+      "optimized": {
+        "median_seconds": 8.079200051724911e-05,
+        "min_seconds": 8.020800305530429e-05,
+        "max_seconds": 8.541700663045049e-05,
+        "stats": {
+          "states": 4,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "path_solver_calls": 0,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 4.3167005060240626e-05,
+          "pair_seconds": 4.199999966658652e-05,
+          "seconds": 8.541700663045049e-05
+        }
+      },
+      "speedup": 0.5337778350946256
+    },
+    {
+      "case": "repaired/bound=4",
+      "source": "public guess: int\nsecret key: int\nmatches = key == guess\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 4.325000918470323e-05,
+        "min_seconds": 4.1749997762963176e-05,
+        "max_seconds": 5.187498754821718e-05,
+        "stats": {
+          "states": 4,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "seconds": 5.187498754821718e-05
+        }
+      },
+      "optimized": {
+        "median_seconds": 8.066598093137145e-05,
+        "min_seconds": 7.800001185387373e-05,
+        "max_seconds": 8.608298958279192e-05,
+        "stats": {
+          "states": 4,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "path_solver_calls": 0,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 4.3832988012582064e-05,
+          "pair_seconds": 4.199999966658652e-05,
+          "seconds": 8.608298958279192e-05
+        }
+      },
+      "speedup": 0.5361616964839147
+    },
+    {
+      "case": "repaired/bound=8",
+      "source": "public guess: int\nsecret key: int\nmatches = key == guess\n",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 4.25000034738332e-05,
+        "min_seconds": 4.149999585933983e-05,
+        "max_seconds": 4.8124988097697496e-05,
+        "stats": {
+          "states": 4,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "seconds": 4.8124988097697496e-05
+        }
+      },
+      "optimized": {
+        "median_seconds": 8.062497363425791e-05,
+        "min_seconds": 7.904201629571617e-05,
+        "max_seconds": 8.312499267049134e-05,
+        "stats": {
+          "states": 4,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 0,
+          "path_solver_calls": 0,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 4.25000034738332e-05,
+          "pair_seconds": 4.037498729303479e-05,
+          "seconds": 8.312499267049134e-05
+        }
+      },
+      "speedup": 0.5271319984131413
+    },
+    {
+      "case": "secret_branch/bound=0",
+      "source": "public threshold: int\nsecret key: int\nif key > threshold:\n    result = 1\nelse:\n    result = 0\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.00499354099156335,
+        "min_seconds": 0.00498254198464565,
+        "max_seconds": 0.005793250020360574,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "seconds": 0.005793250020360574
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.005732207995606586,
+        "min_seconds": 0.005629916995530948,
+        "max_seconds": 0.00583675000234507,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.003399958979571238,
+          "pair_seconds": 0.00243633400532417,
+          "seconds": 0.00583675000234507
+        }
+      },
+      "speedup": 0.8711374387305236
+    },
+    {
+      "case": "secret_branch/bound=2",
+      "source": "public threshold: int\nsecret key: int\nif key > threshold:\n    result = 1\nelse:\n    result = 0\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.005011166998883709,
+        "min_seconds": 0.00501041702227667,
+        "max_seconds": 0.0050742919847834855,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "seconds": 0.005011166998883709
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.005663249990902841,
+        "min_seconds": 0.005634625005768612,
+        "max_seconds": 0.005917542002862319,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.003562666999641806,
+          "pair_seconds": 0.0023545000003650784,
+          "seconds": 0.005917542002862319
+        }
+      },
+      "speedup": 0.8848571062434812
+    },
+    {
+      "case": "secret_branch/bound=4",
+      "source": "public threshold: int\nsecret key: int\nif key > threshold:\n    result = 1\nelse:\n    result = 0\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.005085125012556091,
+        "min_seconds": 0.004928957991069183,
+        "max_seconds": 0.005551084002945572,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "seconds": 0.005551084002945572
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.005758917017374188,
+        "min_seconds": 0.005724874994484708,
+        "max_seconds": 0.005786084017017856,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.003378708992386237,
+          "pair_seconds": 0.0023799580230843276,
+          "seconds": 0.005758917017374188
+        }
+      },
+      "speedup": 0.8830002233431528
+    },
+    {
+      "case": "secret_branch/bound=8",
+      "source": "public threshold: int\nsecret key: int\nif key > threshold:\n    result = 1\nelse:\n    result = 0\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.004935292003210634,
+        "min_seconds": 0.004923583997879177,
+        "max_seconds": 0.00498404199606739,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "seconds": 0.00498404199606739
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.005744832975324243,
+        "min_seconds": 0.0056834999995771796,
+        "max_seconds": 0.005829917005030438,
+        "stats": {
+          "states": 7,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.003334332985104993,
+          "pair_seconds": 0.0024099999864120036,
+          "seconds": 0.005744832975324243
+        }
+      },
+      "speedup": 0.8590836364449885
+    },
+    {
+      "case": "secret_loop/bound=0",
+      "source": "secret count: int\ni = 0\nwhile (i < count) and (i < 4):\n    i = i + 1\n",
+      "status": "inconclusive",
+      "baseline": {
+        "median_seconds": 0.0033174580021295696,
+        "min_seconds": 0.0033166659995913506,
+        "max_seconds": 0.003342791023897007,
+        "stats": {
+          "states": 4,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 2,
+          "seconds": 0.0033174580021295696
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.003741499996976927,
+        "min_seconds": 0.003712125006131828,
+        "max_seconds": 0.0037609169958159328,
+        "stats": {
+          "states": 4,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 2,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.003328207996673882,
+          "pair_seconds": 0.00041279199649579823,
+          "seconds": 0.003741499996976927
+        }
+      },
+      "speedup": 0.886665242499004
+    },
+    {
+      "case": "secret_loop/bound=2",
+      "source": "secret count: int\ni = 0\nwhile (i < count) and (i < 4):\n    i = i + 1\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.012771125009749085,
+        "min_seconds": 0.01269537498592399,
+        "max_seconds": 0.013379083015024662,
+        "stats": {
+          "states": 10,
+          "paths": 3,
+          "pairs": 1,
+          "solver_calls": 7,
+          "seconds": 0.013379083015024662
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.015374582988442853,
+        "min_seconds": 0.015115458983927965,
+        "max_seconds": 0.015491707978071645,
+        "stats": {
+          "states": 10,
+          "paths": 3,
+          "pairs": 1,
+          "solver_calls": 7,
+          "path_solver_calls": 6,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.011009832989657298,
+          "pair_seconds": 0.004481125011807308,
+          "seconds": 0.015491707978071645
+        }
+      },
+      "speedup": 0.8306648069316221
+    },
+    {
+      "case": "secret_loop/bound=4",
+      "source": "secret count: int\ni = 0\nwhile (i < count) and (i < 4):\n    i = i + 1\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.020512582996161655,
+        "min_seconds": 0.019782916991971433,
+        "max_seconds": 0.020749290997628123,
+        "stats": {
+          "states": 16,
+          "paths": 5,
+          "pairs": 1,
+          "solver_calls": 11,
+          "seconds": 0.019782916991971433
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.02746841701446101,
+        "min_seconds": 0.02684041700558737,
+        "max_seconds": 0.027886874973773956,
+        "stats": {
+          "states": 16,
+          "paths": 5,
+          "pairs": 1,
+          "solver_calls": 11,
+          "path_solver_calls": 10,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.01802099999622442,
+          "pair_seconds": 0.008816916000796482,
+          "seconds": 0.02684041700558737
+        }
+      },
+      "speedup": 0.7467697532538045
+    },
+    {
+      "case": "secret_loop/bound=8",
+      "source": "secret count: int\ni = 0\nwhile (i < count) and (i < 4):\n    i = i + 1\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.02121170799364336,
+        "min_seconds": 0.02060083401738666,
+        "max_seconds": 0.02218320799875073,
+        "stats": {
+          "states": 16,
+          "paths": 5,
+          "pairs": 1,
+          "solver_calls": 11,
+          "seconds": 0.02060083401738666
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.029678833001526073,
+        "min_seconds": 0.027827875019283965,
+        "max_seconds": 0.02992237501894124,
+        "stats": {
+          "states": 16,
+          "paths": 5,
+          "pairs": 1,
+          "solver_calls": 11,
+          "path_solver_calls": 10,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.018786625005304813,
+          "pair_seconds": 0.009040208999067545,
+          "seconds": 0.027827875019283965
+        }
+      },
+      "speedup": 0.7147082903344839
+    },
+    {
+      "case": "unbounded_loop/bound=0",
+      "source": "secret count: int\ni = 0\nwhile i < count:\n    i = i + 1\n",
+      "status": "inconclusive",
+      "baseline": {
+        "median_seconds": 0.00434474999201484,
+        "min_seconds": 0.004095790995052084,
+        "max_seconds": 0.00443391699809581,
+        "stats": {
+          "states": 4,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 2,
+          "seconds": 0.00443391699809581
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.004399791010655463,
+        "min_seconds": 0.004341083025792614,
+        "max_seconds": 0.004488749982556328,
+        "stats": {
+          "states": 4,
+          "paths": 1,
+          "pairs": 0,
+          "solver_calls": 2,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.004062249994603917,
+          "pair_seconds": 0.0003369170008227229,
+          "seconds": 0.004399791010655463
+        }
+      },
+      "speedup": 0.987490083390933
+    },
+    {
+      "case": "unbounded_loop/bound=2",
+      "source": "secret count: int\ni = 0\nwhile i < count:\n    i = i + 1\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.01811083298525773,
+        "min_seconds": 0.01795016700634733,
+        "max_seconds": 0.01822408300358802,
+        "stats": {
+          "states": 10,
+          "paths": 3,
+          "pairs": 1,
+          "solver_calls": 7,
+          "seconds": 0.01811083298525773
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.019755457993596792,
+        "min_seconds": 0.01967254199553281,
+        "max_seconds": 0.020428541989531368,
+        "stats": {
+          "states": 10,
+          "paths": 3,
+          "pairs": 1,
+          "solver_calls": 7,
+          "path_solver_calls": 6,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.015624708001269028,
+          "pair_seconds": 0.004129082983126864,
+          "seconds": 0.019755457993596792
+        }
+      },
+      "speedup": 0.9167508539223882
+    },
+    {
+      "case": "unbounded_loop/bound=4",
+      "source": "secret count: int\ni = 0\nwhile i < count:\n    i = i + 1\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.04254829199635424,
+        "min_seconds": 0.03422174998559058,
+        "max_seconds": 0.04528662501252256,
+        "stats": {
+          "states": 16,
+          "paths": 5,
+          "pairs": 1,
+          "solver_calls": 11,
+          "seconds": 0.03422174998559058
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.042880749999312684,
+        "min_seconds": 0.04217862500809133,
+        "max_seconds": 0.0486555419920478,
+        "stats": {
+          "states": 16,
+          "paths": 5,
+          "pairs": 1,
+          "solver_calls": 11,
+          "path_solver_calls": 10,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.03251954200095497,
+          "pair_seconds": 0.009657334012445062,
+          "seconds": 0.04217862500809133
+        }
+      },
+      "speedup": 0.9922469172539246
+    },
+    {
+      "case": "unbounded_loop/bound=8",
+      "source": "secret count: int\ni = 0\nwhile i < count:\n    i = i + 1\n",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.034501499991165474,
+        "min_seconds": 0.03371041698846966,
+        "max_seconds": 0.05346274998737499,
+        "stats": {
+          "states": 28,
+          "paths": 9,
+          "pairs": 1,
+          "solver_calls": 19,
+          "seconds": 0.05346274998737499
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.046337250008946285,
+        "min_seconds": 0.0457005409989506,
+        "max_seconds": 0.04787433301680721,
+        "stats": {
+          "states": 28,
+          "paths": 9,
+          "pairs": 1,
+          "solver_calls": 19,
+          "path_solver_calls": 18,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.03418029099702835,
+          "pair_seconds": 0.01369304201216437,
+          "seconds": 0.04787433301680721
+        }
+      },
+      "speedup": 0.7445737497262851
+    },
+    {
+      "case": "public_branches/1",
+      "source": "public b0: bool\nif b0:\n    pass",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.0018223339866381139,
+        "min_seconds": 0.0018157919985242188,
+        "max_seconds": 0.002172458014683798,
+        "stats": {
+          "states": 5,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "seconds": 0.002172458014683798
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.001701959001366049,
+        "min_seconds": 0.0016742500010877848,
+        "max_seconds": 0.0017413330206181854,
+        "stats": {
+          "states": 5,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 2,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 1,
+          "public_unknown": 0,
+          "pairs_pruned": 1,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.0013107499980833381,
+          "pair_seconds": 0.0004300830187276006,
+          "seconds": 0.0017413330206181854
+        }
+      },
+      "speedup": 1.0707273119831018
+    },
+    {
+      "case": "public_branches/2",
+      "source": "public b0: bool\npublic b1: bool\nif b0:\n    pass\nif b1:\n    pass",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.007815166987711564,
+        "min_seconds": 0.0076992080139461905,
+        "max_seconds": 0.008183416997781023,
+        "stats": {
+          "states": 12,
+          "paths": 4,
+          "pairs": 6,
+          "solver_calls": 12,
+          "seconds": 0.008183416997781023
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.005200124986004084,
+        "min_seconds": 0.0048951670178212225,
+        "max_seconds": 0.006111458002123982,
+        "stats": {
+          "states": 12,
+          "paths": 4,
+          "pairs": 6,
+          "solver_calls": 6,
+          "path_solver_calls": 6,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 6,
+          "public_unknown": 0,
+          "pairs_pruned": 6,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.0039905419980641454,
+          "pair_seconds": 0.0012085829803254455,
+          "seconds": 0.005200124986004084
+        }
+      },
+      "speedup": 1.502880605513474
+    },
+    {
+      "case": "public_branches/4",
+      "source": "public b0: bool\npublic b1: bool\npublic b2: bool\npublic b3: bool\nif b0:\n    pass\nif b1:\n    pass\nif b2:\n    pass\nif b3:\n    pass",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 0.10625116599840112,
+        "min_seconds": 0.1055818329914473,
+        "max_seconds": 0.11299875000258908,
+        "stats": {
+          "states": 50,
+          "paths": 16,
+          "pairs": 120,
+          "solver_calls": 150,
+          "seconds": 0.1055818329914473
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.02727799999411218,
+        "min_seconds": 0.027060499996878207,
+        "max_seconds": 0.027433916984591633,
+        "stats": {
+          "states": 50,
+          "paths": 16,
+          "pairs": 120,
+          "solver_calls": 30,
+          "path_solver_calls": 30,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 120,
+          "public_unknown": 0,
+          "pairs_pruned": 120,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.01914337501511909,
+          "pair_seconds": 0.008134207979310304,
+          "seconds": 0.02727799999411218
+        }
+      },
+      "speedup": 3.8951230303297497
+    },
+    {
+      "case": "public_branches/6",
+      "source": "public b0: bool\npublic b1: bool\npublic b2: bool\npublic b3: bool\npublic b4: bool\npublic b5: bool\nif b0:\n    pass\nif b1:\n    pass\nif b2:\n    pass\nif b3:\n    pass\nif b4:\n    pass\nif b5:\n    pass",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 1.644649042020319,
+        "min_seconds": 1.6265226249815896,
+        "max_seconds": 1.8381775839952752,
+        "stats": {
+          "states": 196,
+          "paths": 64,
+          "pairs": 2016,
+          "solver_calls": 2142,
+          "seconds": 1.8381775839952752
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.13431412499630824,
+        "min_seconds": 0.13411375001305714,
+        "max_seconds": 0.13738662499235943,
+        "stats": {
+          "states": 196,
+          "paths": 64,
+          "pairs": 2016,
+          "solver_calls": 126,
+          "path_solver_calls": 126,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 2016,
+          "public_unknown": 0,
+          "pairs_pruned": 2016,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.08333683398086578,
+          "pair_seconds": 0.05097608300275169,
+          "seconds": 0.13431412499630824
+        }
+      },
+      "speedup": 12.244795862427157
+    },
+    {
+      "case": "public_branches/8",
+      "source": "public b0: bool\npublic b1: bool\npublic b2: bool\npublic b3: bool\npublic b4: bool\npublic b5: bool\npublic b6: bool\npublic b7: bool\nif b0:\n    pass\nif b1:\n    pass\nif b2:\n    pass\nif b3:\n    pass\nif b4:\n    pass\nif b5:\n    pass\nif b6:\n    pass\nif b7:\n    pass",
+      "status": "no_leak_within_bound",
+      "baseline": {
+        "median_seconds": 27.079972834006185,
+        "min_seconds": 26.811375042016152,
+        "max_seconds": 27.421264582982985,
+        "stats": {
+          "states": 774,
+          "paths": 256,
+          "pairs": 32640,
+          "solver_calls": 33150,
+          "seconds": 27.421264582982985
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.6675550419895444,
+        "min_seconds": 0.665965457999846,
+        "max_seconds": 0.6777164579834789,
+        "stats": {
+          "states": 774,
+          "paths": 256,
+          "pairs": 32640,
+          "solver_calls": 510,
+          "path_solver_calls": 510,
+          "pair_solver_calls": 0,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 32640,
+          "public_unknown": 0,
+          "pairs_pruned": 32640,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.32642212498467416,
+          "pair_seconds": 0.3395425000053365,
+          "seconds": 0.665965457999846
+        }
+      },
+      "speedup": 40.565902630738165
+    },
+    {
+      "case": "secret_branches/1",
+      "source": "secret b0: bool\nif b0:\n    pass",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.0019660830148495734,
+        "min_seconds": 0.0018644170195329934,
+        "max_seconds": 0.0024985830241348594,
+        "stats": {
+          "states": 5,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "seconds": 0.0024985830241348594
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.002169124985812232,
+        "min_seconds": 0.0021524170006159693,
+        "max_seconds": 0.0023532499908469617,
+        "stats": {
+          "states": 5,
+          "paths": 2,
+          "pairs": 1,
+          "solver_calls": 3,
+          "path_solver_calls": 2,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.0012573330022860318,
+          "pair_seconds": 0.0009113750129472464,
+          "seconds": 0.002169124985812232
+        }
+      },
+      "speedup": 0.9063945266913104
+    },
+    {
+      "case": "secret_branches/2",
+      "source": "secret b0: bool\nsecret b1: bool\nif b0:\n    pass\nif b1:\n    pass",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.004441625002073124,
+        "min_seconds": 0.004406042018672451,
+        "max_seconds": 0.004445624974323437,
+        "stats": {
+          "states": 12,
+          "paths": 4,
+          "pairs": 1,
+          "solver_calls": 7,
+          "seconds": 0.004445624974323437
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.005200082989176735,
+        "min_seconds": 0.005188624985748902,
+        "max_seconds": 0.005321166972862557,
+        "stats": {
+          "states": 12,
+          "paths": 4,
+          "pairs": 1,
+          "solver_calls": 7,
+          "path_solver_calls": 6,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.0037307919992599636,
+          "pair_seconds": 0.001457540987757966,
+          "seconds": 0.005188624985748902
+        }
+      },
+      "speedup": 0.8541450225540173
+    },
+    {
+      "case": "secret_branches/4",
+      "source": "secret b0: bool\nsecret b1: bool\nsecret b2: bool\nsecret b3: bool\nif b0:\n    pass\nif b1:\n    pass\nif b2:\n    pass\nif b3:\n    pass",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.019659459008835256,
+        "min_seconds": 0.019490125006996095,
+        "max_seconds": 0.019735458015929908,
+        "stats": {
+          "states": 50,
+          "paths": 16,
+          "pairs": 1,
+          "solver_calls": 31,
+          "seconds": 0.019735458015929908
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.025197832990670577,
+        "min_seconds": 0.02519141699303873,
+        "max_seconds": 0.025286084011895582,
+        "stats": {
+          "states": 50,
+          "paths": 16,
+          "pairs": 1,
+          "solver_calls": 31,
+          "path_solver_calls": 30,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.019006584014277905,
+          "pair_seconds": 0.006279125023866072,
+          "seconds": 0.025286084011895582
+        }
+      },
+      "speedup": 0.7802043539265504
+    },
+    {
+      "case": "secret_branches/6",
+      "source": "secret b0: bool\nsecret b1: bool\nsecret b2: bool\nsecret b3: bool\nsecret b4: bool\nsecret b5: bool\nif b0:\n    pass\nif b1:\n    pass\nif b2:\n    pass\nif b3:\n    pass\nif b4:\n    pass\nif b5:\n    pass",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.08084354101447389,
+        "min_seconds": 0.08066808301373385,
+        "max_seconds": 0.08086854199063964,
+        "stats": {
+          "states": 196,
+          "paths": 64,
+          "pairs": 1,
+          "solver_calls": 127,
+          "seconds": 0.08084354101447389
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.112182999990182,
+        "min_seconds": 0.11207387500326149,
+        "max_seconds": 0.11222991699469276,
+        "stats": {
+          "states": 196,
+          "paths": 64,
+          "pairs": 1,
+          "solver_calls": 127,
+          "path_solver_calls": 126,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.07976912500453182,
+          "pair_seconds": 0.03246049999142997,
+          "seconds": 0.11222991699469276
+        }
+      },
+      "speedup": 0.7206398564983031
+    },
+    {
+      "case": "secret_branches/8",
+      "source": "secret b0: bool\nsecret b1: bool\nsecret b2: bool\nsecret b3: bool\nsecret b4: bool\nsecret b5: bool\nsecret b6: bool\nsecret b7: bool\nif b0:\n    pass\nif b1:\n    pass\nif b2:\n    pass\nif b3:\n    pass\nif b4:\n    pass\nif b5:\n    pass\nif b6:\n    pass\nif b7:\n    pass",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.32522970900754444,
+        "min_seconds": 0.3242706249875482,
+        "max_seconds": 0.32657862501218915,
+        "stats": {
+          "states": 774,
+          "paths": 256,
+          "pairs": 1,
+          "solver_calls": 511,
+          "seconds": 0.32657862501218915
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.4906626669981051,
+        "min_seconds": 0.4901498749968596,
+        "max_seconds": 0.4928352080169134,
+        "stats": {
+          "states": 774,
+          "paths": 256,
+          "pairs": 1,
+          "solver_calls": 511,
+          "path_solver_calls": 510,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.3250447499740403,
+          "pair_seconds": 0.16561762499623,
+          "seconds": 0.4906626669981051
+        }
+      },
+      "speedup": 0.6628376904998978
+    },
+    {
+      "case": "mixed_public_secret/6",
+      "source": "public b0: bool\npublic b1: bool\npublic b2: bool\npublic b3: bool\npublic b4: bool\npublic b5: bool\nsecret s: bool\nif b0:\n    pass\nif b1:\n    pass\nif b2:\n    pass\nif b3:\n    pass\nif b4:\n    pass\nif b5:\n    pass\nif s:\n    pass",
+      "status": "leak",
+      "baseline": {
+        "median_seconds": 0.16203037500963546,
+        "min_seconds": 0.16170054199756123,
+        "max_seconds": 0.16227183400769718,
+        "stats": {
+          "states": 389,
+          "paths": 128,
+          "pairs": 1,
+          "solver_calls": 255,
+          "seconds": 0.16227183400769718
+        }
+      },
+      "optimized": {
+        "median_seconds": 0.25422220799373463,
+        "min_seconds": 0.2540230840095319,
+        "max_seconds": 0.25452262500766665,
+        "stats": {
+          "states": 389,
+          "paths": 128,
+          "pairs": 1,
+          "solver_calls": 255,
+          "path_solver_calls": 254,
+          "pair_solver_calls": 1,
+          "public_solver_calls": 0,
+          "public_cache_hits": 0,
+          "public_literal_conflicts": 0,
+          "public_unknown": 0,
+          "pairs_pruned": 0,
+          "renamed_path_cache_hits": 0,
+          "path_seconds": 0.1609828750079032,
+          "pair_seconds": 0.0930397080082912,
+          "seconds": 0.2540230840095319
+        }
+      },
+      "speedup": 0.6373572800281427
+    }
+  ]
+}

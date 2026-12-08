@@ -1,0 +1,3 @@
+public guess: int
+secret key: int
+matches = key == guess
